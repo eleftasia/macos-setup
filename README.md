@@ -90,6 +90,8 @@ Some of my Karabiner Elements modifications are [here](karabiner-elements-modifi
 
 [Stats](https://mac-stats.com/)
 
+[Hot](https://github.com/macmade/hot)
+
 ### Storage management
 
 [DaisyDisk](https://daisydiskapp.com/)
