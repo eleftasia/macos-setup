@@ -1,4 +1,4 @@
-# Eleftheria Anastasia's Recommended MacOS Setup and Applications
+# eleftasia's Recommended MacOS Setup and Applications
 
 ## Terminal
 
